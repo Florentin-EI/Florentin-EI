@@ -15,9 +15,9 @@
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/git-dark.svg" width="46" height="46" alt="Git" title="Git">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/github-dark.svg" width="46" height="46" alt="GitHub" title="GitHub">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/cursor-dark.svg" width="46" height="46" alt="Cursor" title="Cursor">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/jira-dark.svg" width="46" height="46" alt="Jira" title="Jira">
 </p><p align="center">
   <a href="https://www.lecocondelaura.fr/">Le Cocon de Laura</a> &nbsp;·&nbsp;
-  <a href="mailto:florentin.fallon@outlook.fr">Me contacter</a>
+  <a href="mailto:contact.fallonflorentin@gmail.com">Me contacter</a>
 </p><p align="center">
-  <a href="https://github.com/Florentin-F?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FFlorentin-F&amp;query=%24.public_repos&amp;label=D%C3%A9p%C3%B4ts%20publics&amp;style=flat-square&amp;labelColor=212933&amp;color=18784B" alt="Dépôts publics"></a>
-  <a href="https://github.com/Florentin-F?tab=repositories"><img src="https://img.shields.io/github/stars/Florentin-F?label=%C3%89toiles%20re%C3%A7ues&amp;style=flat-square&amp;labelColor=212933&amp;color=18784B" alt="Étoiles reçues"></a>
-  <a href="https://github.com/Florentin-F?tab=followers"><img src="https://img.shields.io/github/followers/Florentin-F?label=Abonn%C3%A9s&amp;style=flat-square&amp;labelColor=212933&amp;color=18784B" alt="Abonnés"></a>
+  <a href="https://github.com/Florentin-EI?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FFlorentin-EI&amp;query=%24.public_repos&amp;label=D%C3%A9p%C3%B4ts%20publics&amp;style=flat-square&amp;labelColor=212933&amp;color=18784B" alt="Dépôts publics"></a>
+  <a href="https://github.com/Florentin-EI?tab=repositories"><img src="https://img.shields.io/github/stars/Florentin-EI?label=%C3%89toiles%20re%C3%A7ues&amp;style=flat-square&amp;labelColor=212933&amp;color=18784B" alt="Étoiles reçues"></a>
+  <a href="https://github.com/Florentin-EI?tab=followers"><img src="https://img.shields.io/github/followers/Florentin-EI?label=Abonn%C3%A9s&amp;style=flat-square&amp;labelColor=212933&amp;color=18784B" alt="Abonnés"></a>
 </p>
